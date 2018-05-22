@@ -12,6 +12,8 @@ Stack used:
 * jQuery
 * Slick package (http://kenwheeler.github.io/slick/)
 
+Working WebApp is available here: https://nikita-pizza.herokuapp.com/
+
 # How to install and use
 
 1. Install Meteor using commands from official website: https://www.meteor.com/install
