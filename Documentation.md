@@ -17,7 +17,8 @@ Stack used:
 1. Install Meteor using commands from official website: https://www.meteor.com/install
 2. Download ZIP-archive or clone this repo to your local machine
 3. Navigate to this repo `$ cd pizza-mockup`
-4. Start meteor `$ meteor`
+4. Run `$ meteor npm install`
+5. Start meteor `$ meteor`
 
 # Structure
 
